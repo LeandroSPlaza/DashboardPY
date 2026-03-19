@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎬 Qual filme assistir hoje?
 
 ## 📌 Objetivo
@@ -91,3 +92,7 @@ streamlit run app.py
 ## 👨‍💻 Autor
 
 Leandro
+=======
+# DashboardPY
+Projeto da matéria "Laboratório Web"
+>>>>>>> 005844ad73bf0ef95f7d3665913d531e49c80bf7
