@@ -1,0 +1,14 @@
+# Ignorar arquivos de dados
+movies.csv
+
+# Ambiente virtual
+.venv/
+venv/
+
+# Cache do Python
+__pycache__/
+*.pyc
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
